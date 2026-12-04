@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: theme('colors.bg');
+    color: theme('colors.text');
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overscroll-behavior-y: none;
+    background-color: theme('colors.bg');
+    color: theme('colors.text');
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid theme('colors.accent');
+    outline-offset: 2px;
+  }
+}
+
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(244, 151, 182, 0.04) 1px, transparent 1px),
+    radial-gradient(rgba(244, 151, 182, 0.025) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
